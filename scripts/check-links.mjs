@@ -1,4 +1,4 @@
-import { readdir, readFile, stat } from 'node:fs/promises'
+import { open, readdir, readFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -74,15 +74,18 @@ async function main() {
   }
 
   for (const { source, href, target, hash } of internalTargets.values()) {
+    let file
     try {
-      const info = await stat(target)
+      file = await open(target, 'r')
+      const info = await file.stat()
       if (!info.isFile()) throw new Error('not a file')
       if (hash && target.endsWith('.html')) {
         const id = decodeURIComponent(hash.slice(1))
-        const html = await readFile(target, 'utf8')
+        const html = await file.readFile('utf8')
         if (id && !html.includes(`id="${id}"`) && !html.includes(`name="${id}"`)) errors.push(`${source}: missing anchor ${href}`)
       }
     } catch { errors.push(`${source}: missing exported target ${href}`) }
+    finally { await file?.close() }
   }
 
   if (checkExternal) {
