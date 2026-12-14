@@ -18,7 +18,7 @@
     },
     "dependencies": {
         "gray-matter": "^4.0.3",
-        "isomorphic-dompurify": "^4.7.0",
+        "isomorphic-dompurify": "^4.10.0",
         "marked": "^18.0.10",
         "next": "^16.4.5",
         "react": "^19.2.8",
