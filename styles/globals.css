@@ -150,6 +150,25 @@ footer { color:var(--muted); display:flex; font-size:.75rem; justify-content:spa
 .article-list article>a { font-size:1.5rem; text-align:right; }
 .empty-state { color:var(--muted); padding:3rem 0; }
 .contact-page { background:var(--accent); }
+.certificate-list { margin:0 auto; max-width:1440px; padding:0 5vw 8rem; }
+.certificate-note { color:var(--muted); margin:2rem 0 0; }
+.certificate-group + .certificate-group { margin-top:4rem; }
+.certificate-group>h2 { font-size:clamp(1.8rem,3vw,2.8rem); letter-spacing:-.04em; line-height:1.15; margin:0 0 2rem; }
+.certificate-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem; }
+.certificate-entry { background:var(--surface); border:1px solid var(--line); display:flex; flex-direction:column; min-width:0; }
+.certificate-preview { aspect-ratio:3/2; display:flex; align-items:center; justify-content:center; overflow:hidden; background:#edf0f3; padding:1rem; }
+.certificate-preview>img,.certificate-preview>svg { display:block; width:100%; height:100%; min-height:0; object-fit:contain; }
+.certificate-preview>svg { overflow:hidden; }
+.certificate-entry-copy { border-top:1px solid var(--line); display:flex; flex-direction:column; align-items:flex-start; padding:1.5rem; flex:1; }
+.certificate-entry h3 { font-size:1.5rem; line-height:1.2; letter-spacing:-.025em; margin:.5rem 0 1rem; }
+.certificate-entry p { color:var(--muted); margin:0 0 .5rem; }
+.certificate-entry .certificate-issuer { color:var(--ink); font-weight:750; font-size:.9rem; }
+.certificate-entry .certificate-date { font-size:.9rem; margin-bottom:1.5rem; }
+.certificate-entry a { border:1px solid var(--ink); padding:.65rem 1rem; font-weight:750; margin-top:auto; }
+.certificate-entry a:hover { background:var(--ink); color:#fff; }
+.certificate-entry a+a { margin-top:.75rem; }
+@media(max-width:700px){.certificate-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.certificate-list{padding-bottom:4rem}}
 .contact-page .site-header { border-color:rgba(17,24,39,.25); }
 .contact-hero { margin:0 auto; max-width:1440px; padding:clamp(5rem,10vw,10rem) 5vw 5rem; }
 .contact-hero>p:not(.section-index) { font-size:1.15rem; max-width:720px; }

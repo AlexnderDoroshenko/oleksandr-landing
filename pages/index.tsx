@@ -96,6 +96,7 @@ export default function Home({ posts }: { posts: PostMeta[] }) {
       <header className="site-header">
         <a className="monogram" href="#top" aria-label={lang === 'uk' ? 'OD. — головна' : 'OD. — home'}>OD<span>.</span></a>
         <nav className="desktop-nav" aria-label={lang === 'uk' ? 'Основна навігація' : 'Primary navigation'}>
+          <Link href={{ pathname: '/certificates', query: { lang } }}>{lang === 'uk' ? 'Сертифікати' : 'Certificates'}</Link>
           <a href="#experience">{copy.nav[0]}</a>
           <a href="#expertise">{copy.nav[1]}</a>
           <a href="#projects">{copy.nav[2]}</a>
@@ -104,6 +105,7 @@ export default function Home({ posts }: { posts: PostMeta[] }) {
           <a href="#contact">{copy.nav[5]}</a>
         </nav>
         <MobileNavigation lang={lang}>
+          <Link href={{ pathname: '/certificates', query: { lang } }}>{lang === 'uk' ? 'Сертифікати' : 'Certificates'}</Link>
           <a href="#experience">{copy.nav[0]}</a>
           <a href="#expertise">{copy.nav[1]}</a>
           <a href="#projects">{copy.nav[2]}</a>
