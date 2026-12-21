@@ -135,7 +135,7 @@ export default function KnowledgeCheckPage() {
         </section>}
       </section>
       <aside className="check-official" aria-labelledby="official-title"><p className="section-index">ISTQB / CTFL 4.0</p><h2 id="official-title">{labels.official}</h2><p>{labels.officialIntro}</p>
-        <div className="check-official-main"><a href="https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/" target="_blank" rel="noopener noreferrer">{labels.istqb} ↗</a><a href="https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf" target="_blank" rel="noopener noreferrer">{labels.syllabus} ↗</a><a href="https://astqb.org/resources-test/" target="_blank" rel="noopener noreferrer">{labels.astqb} ↗</a></div>
+        <div className="check-official-main"><a href="https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/" target="_blank" rel="noopener noreferrer">{labels.istqb} ↗</a><a href="https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf" target="_blank" rel="noopener noreferrer">{labels.syllabus} ↗</a><a href="https://astqb.org/resources/" target="_blank" rel="noopener noreferrer">{labels.astqb} ↗</a></div>
         <ul className="check-samples">{officialSamples.map(sample => <li key={sample.set}><strong>{labels.sample} {sample.set} · v{sample.version}</strong><a href={`https://istqb.org/?download_id=${sample.questions}&sdm_process_download=1`} target="_blank" rel="noopener noreferrer">{labels.questions} ↗</a><a href={`https://istqb.org/?download_id=${sample.answers}&sdm_process_download=1`} target="_blank" rel="noopener noreferrer">{labels.answers} ↗</a></li>)}</ul>
       </aside>
     </main>
