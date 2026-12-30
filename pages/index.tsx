@@ -6,6 +6,7 @@ import MobileNavigation from '../components/MobileNavigation'
 import { useLanguage } from '../hooks/useLanguage'
 import { getAllPostMetas } from '../lib/posts'
 import type { PostMeta } from '../lib/posts'
+import { SeasonalFooterDecor, SeasonalHat } from '../components/SeasonalDecorations'
 
 const profile = {
   en: {
@@ -127,7 +128,7 @@ export default function Home({ posts }: { posts: PostMeta[] }) {
         <div className="portrait-wrap">
           {/* The adjacent visible caption already names the portrait. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}<img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/images/avatar.png`} alt="" />
-          <div className="portrait-caption"><span>Oleksandr Doroshenko</span><small>Quality engineering · Odesa, UA</small></div>
+          <div className="portrait-caption"><span><SeasonalHat /> Oleksandr Doroshenko</span><small>Quality engineering · Odesa, UA</small></div>
         </div>
       </section>
 
@@ -179,7 +180,7 @@ export default function Home({ posts }: { posts: PostMeta[] }) {
       </section>
 
       </main>
-      <footer><span>© {new Date().getFullYear()} Oleksandr Doroshenko</span><span>{copy.footer}</span></footer>
+      <footer><SeasonalFooterDecor /><span>© {new Date().getFullYear()} Oleksandr Doroshenko</span><span>{copy.footer}</span></footer>
     </div>
   </>
 }
